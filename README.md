@@ -1,6 +1,5 @@
 ## 👋 Hi, I'm zk615
-
-![Visitors](https://visitor-badge.laobi.icu/badge?page_id=zk615)
+![Profile Views](https://komarev.com/ghpvc/?username=zk615&color=blue)
 
 🚀 Aspiring Developer  
 🌱 Currently learning Web Development  
