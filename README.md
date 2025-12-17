@@ -1,5 +1,7 @@
 ## 👋 Hi, I'm zk615
 
+![Visitors](https://visitor-badge.laobi.icu/badge?page_id=zk615)
+
 🚀 Aspiring Developer  
 🌱 Currently learning Web Development  
 💻 Interested in HTML, CSS, JavaScript & GitHub  
